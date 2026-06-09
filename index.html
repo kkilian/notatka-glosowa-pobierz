@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Notatka Głosowa — pobierz na Maca</title>
+<link rel="icon" type="image/png" href="icon.png">
+<style>
+  :root {
+    --accent: #1d4ed8;
+    --accent-deep: #1e3a8a;
+    --text: #1d1d1f;
+    --muted: #86868b;
+    --bg: #f5f5f7;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    -webkit-font-smoothing: antialiased;
+    line-height: 1.6;
+  }
+
+  .wrap {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 64px 24px 80px;
+  }
+
+  /* Hero */
+  .hero { text-align: center; margin-bottom: 64px; }
+
+  .hero img {
+    width: 128px;
+    height: 128px;
+    margin-bottom: 20px;
+    filter: drop-shadow(0 8px 24px rgba(0, 0, 0, 0.12));
+  }
+
+  .hero h1 {
+    font-size: 40px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    margin-bottom: 10px;
+  }
+
+  .hero p.tagline {
+    font-size: 19px;
+    color: var(--muted);
+    margin-bottom: 36px;
+  }
+
+  .download-btn {
+    display: inline-block;
+    background: var(--accent);
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+    padding: 16px 40px;
+    border-radius: 14px;
+    text-decoration: none;
+    transition: all 0.15s ease;
+    box-shadow: 0 4px 16px rgba(29, 78, 216, 0.3);
+  }
+
+  .download-btn:hover {
+    background: var(--accent-deep);
+    transform: translateY(-1px);
+  }
+
+  .download-btn:active { transform: scale(0.98); }
+
+  .download-note {
+    margin-top: 14px;
+    font-size: 13px;
+    color: var(--muted);
+  }
+
+  /* Steps */
+  h2 {
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    margin-bottom: 24px;
+    text-align: center;
+  }
+
+  .step {
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+    padding: 24px;
+    margin-bottom: 16px;
+    display: flex;
+    gap: 18px;
+    align-items: flex-start;
+  }
+
+  .step-num {
+    flex-shrink: 0;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: var(--accent);
+    color: white;
+    font-size: 17px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .step h3 {
+    font-size: 17px;
+    font-weight: 600;
+    margin-bottom: 6px;
+  }
+
+  .step p {
+    font-size: 15px;
+    color: #424245;
+  }
+
+  .step .hint {
+    margin-top: 10px;
+    font-size: 13.5px;
+    color: var(--muted);
+    background: var(--bg);
+    border-radius: 10px;
+    padding: 10px 14px;
+  }
+
+  .step .path {
+    font-weight: 600;
+    color: var(--text);
+    white-space: nowrap;
+  }
+
+  kbd {
+    font-family: inherit;
+    background: var(--bg);
+    border: 1px solid #d1d1d6;
+    border-bottom-width: 2px;
+    border-radius: 6px;
+    padding: 1px 7px;
+    font-size: 13px;
+    font-weight: 600;
+  }
+
+  /* Usage section */
+  .usage {
+    margin-top: 56px;
+  }
+
+  .usage-card {
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+    padding: 28px;
+  }
+
+  .usage-card p { font-size: 15px; color: #424245; margin-bottom: 14px; }
+  .usage-card p:last-child { margin-bottom: 0; }
+
+  .accent { color: var(--accent); font-weight: 600; }
+
+  footer {
+    margin-top: 64px;
+    text-align: center;
+    font-size: 13px;
+    color: var(--muted);
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="hero">
+    <img src="icon.png" alt="Ikona Notatki Głosowej">
+    <h1>Notatka Głosowa</h1>
+    <p class="tagline">Mówisz — a tekst sam ląduje w&nbsp;schowku.</p>
+    <a class="download-btn" href="https://github.com/kkilian/notatka-glosowa-pobierz/releases/latest/download/Notatka-Glosowa.zip">Pobierz na&nbsp;Maca</a>
+    <div class="download-note">114 MB · dla Maców z&nbsp;czipem Apple (M1 i&nbsp;nowsze) · macOS 13+</div>
+  </div>
+
+  <h2>Instalacja — 4 proste kroki</h2>
+
+  <div class="step">
+    <div class="step-num">1</div>
+    <div>
+      <h3>Rozpakuj i przenieś do Aplikacji</h3>
+      <p>Po pobraniu kliknij dwa razy plik <span class="path">Notatka-Glosowa.zip</span> (znajdziesz go w&nbsp;Pobranych). Pojawi się ikona aplikacji — przeciągnij ją do folderu <span class="path">Aplikacje</span>.</p>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="step-num">2</div>
+    <div>
+      <h3>Pierwsze otwarcie</h3>
+      <p>Kliknij ikonę dwa razy. Mac pokaże ostrzeżenie, że nie może zweryfikować aplikacji — to normalne przy aplikacjach spoza App&nbsp;Store. Kliknij <span class="path">Gotowe</span>, a&nbsp;potem:</p>
+      <div class="hint">
+        <span class="path">Ustawienia systemowe → Prywatność i&nbsp;ochrona</span> → przewiń na sam dół → kliknij <span class="path">Otwórz mimo to</span> i&nbsp;potwierdź. Robisz to tylko raz — potem aplikacja otwiera się normalnie.
+      </div>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="step-num">3</div>
+    <div>
+      <h3>Wklej klucz</h3>
+      <p>Przy pierwszym uruchomieniu aplikacja poprosi o&nbsp;klucz API. Wklej klucz, który dostałaś od Krzyśka, i&nbsp;kliknij <span class="path">Zapisz klucz</span>.</p>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="step-num">4</div>
+    <div>
+      <h3>Daj dostęp do mikrofonu i skrótu</h3>
+      <p>Mac zapyta o&nbsp;dostęp do mikrofonu — kliknij <span class="path">Zezwól</span>. Aplikacja poprosi też o&nbsp;dostęp w&nbsp;<span class="path">Dostępności</span> (żeby działał szybki skrót) i&nbsp;sama pokaże, gdzie kliknąć.</p>
+    </div>
+  </div>
+
+  <div class="usage">
+    <h2>Jak używać</h2>
+    <div class="usage-card">
+      <p><span class="accent">Zwykła notatka:</span> otwórz aplikację, kliknij okrągły przycisk, mów, kliknij ponownie. Tekst pojawi się na ekranie i&nbsp;sam skopiuje do schowka.</p>
+      <p><span class="accent">Szybka notatka — bez otwierania okna:</span> wciśnij <kbd>prawy&nbsp;⌘</kbd> (klawisz command po prawej stronie spacji), powiedz co trzeba i&nbsp;wciśnij <kbd>prawy&nbsp;⌘</kbd> jeszcze raz. Gotowy tekst jest już w&nbsp;schowku — wklejasz go gdzie chcesz przez <kbd>⌘V</kbd>.</p>
+    </div>
+  </div>
+
+  <footer>Notatka Głosowa · zrobione z&nbsp;sercem przez Krzyśka</footer>
+
+</div>
+</body>
+</html>
